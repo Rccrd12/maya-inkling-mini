@@ -1,7 +1,8 @@
 # The models
 
 Two model families run here, each on an engine built for it. This page has each one's files, what they need and
-what is special about it. Back to the [README](../README.md).
+what is special about it. Back to the [README](../README.md). The full guide of each model, with its benchmarks:
+[Qwen4-35B-A3B](models/qwen4-35b-a3b.md), [Inkling 2 Mini](models/inkling-2-mini.md).
 
 - [Qwen4-35B-A3B](#qwen4-35b-a3b)
 - [Inkling 2 Mini](#inkling-2-mini)
@@ -26,8 +27,8 @@ place (`tools/iq_pack.py`), so nothing is converted or copied.
 - **Pictures:** the model's vision tower (`mmproj-F16.gguf`, 0.9 GB), read by `mantissa-vision` on the GPU only while a
   picture is encoded.
 - **Thinking levels:** none, low, high and xhigh.
-- **Measured:** on an RTX 5070 Laptop 8 GB with a Core Ultra 9 285H and 32 GB of RAM, 53-60 tok/s decoded and prompts
-  read at about 1000 tok/s.
+- **Measured:** on an RTX 5070 Laptop 8 GB with a Core Ultra 9 285H and 32 GB of RAM, 55-62 tok/s decoded (depending on
+  the prompt) and prompts read at about 1000 tok/s.
 
 Set it up with `./mantissa.sh --setup` (`START-MANTISSA.bat --setup` on Windows). Its settings: [SETTINGS.md](SETTINGS.md#qwen4-35b-a3b).
 
